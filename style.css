@@ -1,0 +1,133 @@
+@font-face {
+  font-family: brand-name;
+  src: url(./Allura-Regular.ttf);
+
+}
+@font-face {
+  font-family: h1;
+  src: url(./FredokaOne-Regular.ttf);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: arial;
+}
+html,body{
+  height: 100%;
+  padding: 20px;
+  /* background-color: rgb(244, 197, 127); */
+  background: linear-gradient(to bottom,rgb(244, 197, 127)20% ,rgba(0, 0, 0, 1)100%) ;
+}
+
+#main{
+  height: 100%;
+  width: 100%;
+
+}
+
+#nav{
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+a{
+  text-decoration:none;
+  color: black;
+  border: 2px solid rgb(0, 0, 0);
+  padding: 5px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+  display: inline-block;
+}
+
+/* a:hover{
+  padding: 10px;
+} */
+a:hover {
+  transform: scale(1.1);   /* grow smoothly without pushing the other */
+  background-color: rgba(255, 255, 255, 0.1); /* optional */
+}
+
+#shop,#news{
+  margin: 0px 30px;
+}
+
+#brand-name{
+  font-size: 50px;
+  font-family: brand-name;
+  display: inline-block;
+}
+
+
+
+
+#hero-section{
+  position: absolute;
+  top: 20%;
+  left: 15%;
+
+}
+
+h1{
+  font-family: h1;
+  font-size: 200px;
+}
+
+#btmleft{
+  position: absolute;
+  bottom: 10%;
+  width: 250px;
+
+}
+#prd-description{
+  font-size: 18px;
+  color: rgb(125, 127, 128);
+}
+#material-description{
+  color: rgb(125, 127, 128);
+}
+
+#call-to-action {
+  display: flex;
+  justify-content: space-between;
+  /* gap: 1190px; */
+  position: absolute;
+  bottom: 5%;
+  width: 95%;
+}
+
+#nc,#stl{
+  color: white;
+  border-color: white;
+}
+
+img{
+  height: 200px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+img:hover{
+  height: 300px;
+
+}
+
+
+#img1,#img2,#img3{
+  position: absolute;
+}
+#img1{
+  right: 45%;
+  top: 80%;
+}
+#img2{
+  left: 50%;
+  top: 150%;
+}
+#img3{
+  right: 20%;
+  top: 70%;
+}
